@@ -155,10 +155,20 @@ Joshua, moving through the land, repeatedly dug wells (cf. Josh. 19; implied thr
     
 - Isaac dug wells (Gen. 26:18–22)
     
-- Jacob dug wells (John 4:6)
-    
+- Jacob dug wells (John 4:6). Here we see a woman who like Moses is spiritually inexperienced, unsure, but finds living water at the well.
+
+In order to dig a well, there were certain steps you needed to follow.  It’s different today but in Old Testament times you had to:
+1) Select a location
+   - in doing do you needed to find natural depressions and vegetation indicating ground water.  That is to say, you would signs of a source.
+2) Excavate the land
+   - You would begin to dig the well.  You can view this also as doing the work to establish the connection to the source.
+3) Fortify the well
+   - A well digger would use stones or mud bricks to ensure the well didn’t collapse on itself.  In other words, he would work to strengthen his connection with the source.
+4) He might install
 
 Wells represent **intentional places of future encounter**.
+
+To understand the well we also need to understand the people, the time, and the location.  We have to remember that these are people scattered through arid lands.  These are people who are often in the desert like the bedouins of today.  And one thing that is of vital importance to their survival is water.  So what they had to do and what you can almost express as a cultural norm is moving from water to water.
 
 ### **Moses’ Well**
 
