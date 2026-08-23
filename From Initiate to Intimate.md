@@ -164,7 +164,9 @@ In order to dig a well, there were certain steps you needed to follow.  It’s d
    - You would begin to dig the well.  You can view this also as doing the work to establish the connection to the source.
 3) Fortify the well
    - A well digger would use stones or mud bricks to ensure the well didn’t collapse on itself.  In other words, he would work to strengthen his connection with the source.
-4) He might install
+4) He might install a rope and a bucket.  Something with which the people can draw from the source.
+5) He would then name the well.  This was a legal act giving him legal claim over the well and establishing his dominion and authority.
+6) Finally he would protect the well.
 
 Wells represent **intentional places of future encounter**.
 
